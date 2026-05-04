@@ -1,0 +1,15 @@
+.square-img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+}
+
+.slide{
+    padding:20px;
+    background:#f1f1f1;
+    margin-top:10px;
+}
+
+@media(max-width:768px){
+.nav{display:none;}
+}
